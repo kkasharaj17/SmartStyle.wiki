@@ -1,0 +1,1 @@
+### **Klintist Dyrmishi's Personal Log**
