@@ -1,0 +1,1 @@
+### **Sardi Shehu's Personal Log**
