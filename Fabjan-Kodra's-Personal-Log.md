@@ -1,0 +1,1 @@
+### **Fabjan Kodra's Personal Log**
