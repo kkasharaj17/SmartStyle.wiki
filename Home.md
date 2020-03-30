@@ -1,3 +1,13 @@
-Welcome to the rep wiki!
 
-Week One
+***
+# Week One (26/03/2020 - 02/04/2020)
+### Team Contact
+We opened a common WhatsApp group of quick communication and due to COVID-19 this first week was held online on Google Meet where all were present. We elected team captain, Keli Kasharaj, and she directed the meeting. Everything sailed smooth. ^-^
+### Github
+Each team member opened their own Github account and the captain added all of them to the project as contributors.
+### Roles
+We decided on Team Captain, Researcher and Analyst, Designer, and Programmer and Tester as the rough chart for the role division in the project. These roles may be completed by one or more team members (perhaps even by all of the team).
+### Meeting
+For all the next meetings, for now it was pushed due to the situation that they will be held online and a time scheduled agreed by everyone was set.
+### Project
+Two ideas were proposed: a travel agency MIS and a spa and hairdresser salon MIS, from which the latter was agreed upon by the majority. The project will be one on the Management system of a real-life spa and hairdresser business in Tirana. Due to them wanting to not be publicized, it will be named by the group as SmartStyle Ltd.
