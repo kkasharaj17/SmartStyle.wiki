@@ -1,6 +1,6 @@
 
 ***
-# Week One (26/03/2020 - 02/04/2020)
+# Week One++ (26/03/2020 - 02/04/2020)
 ### Team Contact
 We opened a common WhatsApp group of quick communication and due to COVID-19 this first week was held online on Google Meet where all were present. We elected team captain, Keli Kasharaj, and she directed the meeting. Everything sailed smooth. ^-^
 ### Github
