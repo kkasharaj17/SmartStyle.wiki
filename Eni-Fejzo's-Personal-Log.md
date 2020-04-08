@@ -1,6 +1,14 @@
 ### **Eni Fejzo's Personal Log**
-# Week Two (03/04/2020 - 08/04/2020)
-
+# Week Two (03/04/2020 - 08/04/2020
+* The second meeting was organized.
+* Each one of us had a topic assigned since last week's meeting to do a research one.
+* I was given the assignment to do a research on the platforms we could use to build our web app.
+* After a detailed research on advantages and disadvantages of different platforms, I suggested that the technologies we 
+  should use to build the app to be: php for the backend, javascript, html, css & bootstrap for the 
+  frontend, and the last but not the least, the SQLite database.
+* The rest of the team agreed on my suggestions, and together we decided that the technologies mentioned above should be 
+  used to build the app.
+* A more detailed research on the platforms can be found here ()
 ***
 
 # Week One (26/03/2020 - 02/04/2020)
