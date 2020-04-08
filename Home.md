@@ -2,15 +2,15 @@
 ***
 # Week Two (03/04/2020 - 09/04/2020)
 ### Tasked Assigned 
-Prior of this meeting, a few tasks were assigned to all of the team members in regards to the contact with the client and thought up of the overall functionality of the web application, as well as how it will be build. The Users of the system will be: Admin, Secretary, Accountant, Employee and Client (in the first draft).
+Prior to this meeting, a few tasks were assigned to all of the team members in regards to the contact with the client and thought up of the overall functionality of the web application, as well as how it will be build. The Users of the system will be: Admin, Secretary, Accountant, Employee, and Client (in the first draft).
 ### Team Work
-Each member had done prior research on the assigned topic or user functionality and went in turns to elaborate their thoughts and ideas. Since each had researched quite a lot, as a team we decided to open a folder in Github to include all of the individual research of each team member and then reference them shortly in the Personal Log; therefore, to better address each individual work at the end of the project.
+Each member had done prior research on the assigned topic or user functionality and went in turns to elaborate on their thoughts and ideas. Since each had researched quite a lot, as a team we decided to open a folder in Github to include all of the individual research of each team member and then reference them shortly in the Personal Log; therefore, to better address each individual work at the end of the project. The research files of every member can be found in following the path SmartStyle/Documents/TeamResearch and there each file has the name of the team member who prepared it.
 ### Next Meeting
 Before the upcoming week, the requirements section will be explained by the professor and we will once again divide this work between ourselves. The meeting will be held online and at a time schedule agreed by everyone.
 ***
 # Week One++ (26/03/2020 - 02/04/2020)
 ### Team Contact
-We opened a common WhatsApp group of quick communication and due to COVID-19 this first week was held online on Google Meet where all were present. We elected team captain, Keli Kasharaj, and she directed the meeting. Everything sailed smooth. ^-^
+We opened a common WhatsApp group of quick communication and due to COVID-19 this first week was held online on Google Meet where all were present. We elected team captain, Keli Kasharaj, and she directed the meeting. Everything sailed smoothly. ^-^
 ### Github
 Each team member opened their own Github account and the captain added all of them to the project as contributors.
 ### Roles
