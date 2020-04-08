@@ -1,4 +1,7 @@
 ### **Eni Fejzo's Personal Log**
+# Week Two (03/04/2020 - 08/04/2020)
+
+***
 
 # Week One (26/03/2020 - 02/04/2020)
 ***
