@@ -2,7 +2,7 @@
 ***
 # Week Two (03/04/2020 - 09/04/2020)
 ### Tasked Assigned 
-The group conducted, two meetings for the second week. Prior of these meetings, a few tasks were assigned to all of the team members in regards to the contact with the client and thought up of the overall functionality of the web application, as well as how it will be build. The Users of the system will be: Admin, Secretary, Accountant, Employee and Client (in the first draft).
+Prior of this meeting, a few tasks were assigned to all of the team members in regards to the contact with the client and thought up of the overall functionality of the web application, as well as how it will be build. The Users of the system will be: Admin, Secretary, Accountant, Employee and Client (in the first draft).
 ### Team Work
 Each member had done prior research on the assigned topic or user functionality and went in turns to elaborate their thoughts and ideas. Since each had researched quite a lot, as a team we decided to open a folder in Github to include all of the individual research of each team member and then reference them shortly in the Personal Log; therefore, to better address each individual work at the end of the project.
 ### Next Meeting
