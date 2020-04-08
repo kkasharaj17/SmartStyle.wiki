@@ -1,5 +1,6 @@
 ### **Eni Fejzo's Personal Log**
 # Week Two (03/04/2020 - 08/04/2020
+***
 * The second meeting was organized.
 * Each one of us had a topic assigned since last week's meeting to do a research one.
 * I was given the assignment to do a research on the platforms we could use to build our web app.
@@ -8,8 +9,8 @@
   frontend, and the last but not the least, the SQLite database.
 * The rest of the team agreed on my suggestions, and together we decided that the technologies mentioned above should be 
   used to build the app.
-* A more detailed research on the platforms can be found here ()
-***
+* A more detailed research on the platforms can be found here :(https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-1.pdf)
+
 
 # Week One (26/03/2020 - 02/04/2020)
 ***
