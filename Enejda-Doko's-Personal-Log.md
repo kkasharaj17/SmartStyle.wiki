@@ -13,4 +13,4 @@
 *  I agreed on hair salon MIS idea that was presented by the group.
 *  Number and types of users were decided: Administrator,employees,accountant,client.
 *  Made several suggestions to equip the system with functionalities, for example: a specific user (secretary) will be responsible for scheduling clients' appointments.
-*  Determined goals for next week:exploring UML diagrams,activity flowcharts and starting to work on them.
+*  Determined goals for following weeks:making researches,exploring UML diagrams,activity flowcharts and starting to work on them.
