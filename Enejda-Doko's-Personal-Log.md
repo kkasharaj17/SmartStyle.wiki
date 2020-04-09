@@ -3,7 +3,8 @@
  1. Decided on doing some research about the visual interface the users of software might have.
 2. Analyzed similar softwares and picked on best features in compliance with our business requirements as well.
 3. Discussed with the group the ideas I had about the client and employee side of software.
-_for more details regarding my work a pdf material is attached on file _
+4. Evaluated others' work and we all discussed in group about our progress.
+* for more details regarding my work, a pdf material is attached on file Team Research 
 
 # Week 1
 *  I participated in the online group meeting.
