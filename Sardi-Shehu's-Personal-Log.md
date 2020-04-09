@@ -1,4 +1,6 @@
 ### **Sardi Shehu's Personal Log**
+
+***
 ## Week Two
 I was present in our team meeting and I have been thinking on the accounting perspective, respectively on the inventory functionality, employees salaries and contributions and the sale point to the clientele. 
 In the inventory, I suggest using a form as an invoice to add products bought to the inventory will all inform of a real invoice plus information specific to the inventory.
