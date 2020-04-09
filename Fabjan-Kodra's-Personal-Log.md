@@ -1,4 +1,14 @@
 ### **Fabjan Kodra's Personal Log**
+
+***
+## Week 2
+We made a meeting yesterday and we discussed the goals of the project and our personal duty. Every single of us gives a lot of ideas of how to perfect this project.
+My duty is to be the admin dashboard. When we was discussing about the design of the website and how we was going to manage but also to give a good service to our client. I gave a ideas that was really like from my group
+members. My ideas was to make our website with two language in the Albanian language and also in the
+English because in a place like Tirana with many tourist and foreign people that live there there
+are too many of them that do not speak Albania. That's why the English is very important but also
+our national language also is important too.
+***
 ## Week 1
 After the professor decided that the groups would be 6 people, I started communicating with my group about the project we were going to do. Then I opened a github and started giving my contribution. 
 The team reiterated the idea of the project and made a division of labor that each of us is responsible for. I believe I am most suited to the role of the Researcher and Analyst, but I will help everyone and accept any job given within my abilities.
