@@ -1,7 +1,13 @@
 ### **Enejda Doko's Personal Log**
+#Week 2
+ 1. Decided on doing some research about the visual interface the users of software might have.
+2. Analyzed similar softwares and picked on best features in compliance with our business requirements as well.
+3.Discussed with the group the ideas I had about the client and employee side of software.
+_for more details regarding my work a pdf material is attached on file _
+
 # Week 1
 *  I participated in the online group meeting.
-* I decided that I would be most suitable in the role of designer but I am available to give my contribution to other parts of the project as well.
+* decided that I would be most suitable in the role of designer but I am available to give my contribution to other parts of the project as well.
 * Successfully created GitHub account and joined the project initiated by Keli.
 *  I agreed on hair salon MIS idea that was presented by the group.
 *  Number and types of users were decided: Administrator,employees,accountant,client.
