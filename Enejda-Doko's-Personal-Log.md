@@ -1,8 +1,8 @@
 ### **Enejda Doko's Personal Log**
-#Week 2
+ # Week 2
  1. Decided on doing some research about the visual interface the users of software might have.
 2. Analyzed similar softwares and picked on best features in compliance with our business requirements as well.
-3.Discussed with the group the ideas I had about the client and employee side of software.
+3. Discussed with the group the ideas I had about the client and employee side of software.
 _for more details regarding my work a pdf material is attached on file _
 
 # Week 1
