@@ -1,7 +1,8 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
 # Week Three (10/04/2020 - 16/04/2020)
-We had another meeting where 
+We had another meeting where the team leader gave us different tasks and I picked Dependability and security requirements. I did some research on what they are and how we can adapt them to our site. There was a lot of information according to the requirements I picked so I narrowed it down. I focused mainly on the main points and came up with how we can use them and benefit from them. Further information is on team research under the name Klintist-Dyrmishi-2 on documents.
+***
 # Week Two (03/04/2020 - 09/04/2020)
 The team leader gave us several tasks where each member had to pick 2 topics and research about them. Personally I picked
 Client reservations and privileges and Contact with suppliers. I did some research on hairstyling salons and found some interesting stuff that we can use on our program starting from client accounts, to competitions and membership titles. Regarding "Contact with suppliers" I had several ideas that we can use on our program to make everything easier for us and even opportunities to get contacted by different suppliers in the market. My ideas were liked in general and we will pick some of them to apply to our website. For further information, I uploaded my work on team research under the name Klintist-Dyrmishi-1 on documents. 
