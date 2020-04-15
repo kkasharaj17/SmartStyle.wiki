@@ -1,6 +1,6 @@
 ### **Fabjan Kodra's Personal Log**
 ***
-Week 3
+## Week 3
 We had a third meeting and we discussed the specifications requirements process.
 As the one responsible for the admin user i chose to work on the usability requirements and efficiency requirements
 First of all I started searching on the internet  to have a clear idea for what those two requirements are.
