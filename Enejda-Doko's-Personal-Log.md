@@ -1,12 +1,5 @@
 ### **Enejda Doko's Personal Log**
- # Week 2
- 1. Decided on doing some research about the visual interface the users of software might have.
-2. Analyzed similar softwares and picked on best features in compliance with our business requirements as well.
-3. Discussed with the group the ideas I had about the client and employee side of software.
-4. Evaluated others' work and we all discussed in group about our progress.
-* for more details regarding my work, a pdf material is attached on file Team Research 
-
-# Week 1
+ # Week 1
 *  I participated in the online group meeting.
 * decided that I would be most suitable in the role of designer but I am available to give my contribution to other parts of the project as well.
 * Successfully created GitHub account and joined the project initiated by Keli.
@@ -14,3 +7,19 @@
 *  Number and types of users were decided: Administrator,employees,accountant,client.
 *  Made several suggestions to equip the system with functionalities, for example: a specific user (secretary) will be responsible for scheduling clients' appointments.
 *  Determined goals for following weeks:making researches,exploring UML diagrams,activity flowcharts and starting to work on them.
+
+# Week 2
+ 1. Decided on doing some research about the visual interface the users of software might have.
+2. Analyzed similar softwares and picked on best features in compliance with our business requirements as well.
+3. Discussed with the group the ideas I had about the client and employee side of software.
+4. Evaluated others' work and we all discussed in group about our progress.
+* for more details regarding my work, a pdf material is attached on file Team Research 
+
+# Week 3
+
+* I was engaged with making research on legislative and accounting requirements as part of the non-functional requirements which are fundamental for a secure SDLC(Software Development Life Cycle)
+* Studied laws and regulations under which the system shall be constructed 
+ decided upon requirements which are according to regulations but meet the customer’s requests as well. 
+* In addition, the most beneficial methods and techniques to be implemented are decided ,aiming the best quality and high standards. 
+* Also, important focus was given to laws regulating taxation system in Albania as they play an important role in the accounting and audit processes of the system.
+
