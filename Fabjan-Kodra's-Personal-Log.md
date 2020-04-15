@@ -1,9 +1,16 @@
 ### **Fabjan Kodra's Personal Log**
+***
+Week 3
+We had a third meeting and we discussed the specifications requirements process.
+As the one responsible for the admin user i chose to work on the usability requirements and efficiency requirements
+First of all I started searching on the internet  to have a clear idea for what those two requirements are.
+Secondly  I started working on the details for each of the requirements by consulting with my group members about ideas and information they might have and also by making research on the internet and also by seeing others project examples and by watching tutorials videos that i find very useful.
+
 
 ***
 ## Week 2
 We made a meeting yesterday and we discussed the goals of the project and our personal duty. Every single of us gives a lot of ideas of how to perfect this project.
-My duty is to be the admin dashboard. When we was discussing about the design of the website and how we was going to manage but also to give a good service to our client. I gave a ideas that was really like from my group
+My duty is to propose ideas how the admin dashboard should be and function. When we was discussing about the design of the website and how we was going to manage but also to give a good service to our client. I gave a ideas that was really like from my group
 members. My ideas was to make our website with two language in the Albanian language and also in the
 English because in a place like Tirana with many tourist and foreign people that live there there
 are too many of them that do not speak Albania. That's why the English is very important but also
