@@ -1,7 +1,15 @@
 
 ***
+# Week Three (10/04/2020 - 16/04/2020)
+### Tasks Assigned 
+As always tasks were assigned prior to the meeting for all the members to work on. It was assigned a group of the non functional requirements to each group member and the functional requirements and the project overview to the team captain to complete. 
+### Team Work
+Each member had researched and presented their work at the meeting for all to understand what each requirement stood for and to leave space for reviews or feedback, also for the work to not be replicated so that all could bring something new to this part of the project.
+### Next Meeting
+The meeting will once again be held online. By the next meeting, most of the research will be finished and only the filing part will be left. Moreover, in this meeting, the draft sketches of the project's interface will be drawn (most probably by hand).
+***
 # Week Two (03/04/2020 - 09/04/2020)
-### Tasked Assigned 
+### Tasks Assigned 
 Prior to this meeting, a few tasks were assigned to all of the team members in regards to the contact with the client and thought up of the overall functionality of the web application, as well as how it will be build. The Users of the system will be: Admin, Secretary, Accountant, Employee, and Client (in the first draft).
 ### Team Work
 Each member had done prior research on the assigned topic or user functionality and went in turns to elaborate on their thoughts and ideas. Since each had researched quite a lot, as a team we decided to open a folder in Github to include all of the individual research of each team member and then reference them shortly in the Personal Log; therefore, to better address each individual work at the end of the project. The research files of every member can be found in following the path SmartStyle/Documents/TeamResearch and there each file has the name of the team member who prepared it.
