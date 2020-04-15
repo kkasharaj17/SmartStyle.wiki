@@ -11,7 +11,9 @@
   them with clear information on how their data will be used. Developers on the other hand should not take any steps that 
   might put the customer’s business interests at risk, and respect the rights and entitlements of other developers, 
   avoiding plagiarism or the unethical or even illegal use of software components built by others.
- * A more detailed research on the ethical and regulatory requirements can be found here:(https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-1.pdf)
+ * A more detailed research on the ethical and regulatory requirements can be found here. The research will be finalized 
+   by next week. 
+  (https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-2.pdf)
 
 # Week Two (03/04/2020 - 08/04/2020
 ***
