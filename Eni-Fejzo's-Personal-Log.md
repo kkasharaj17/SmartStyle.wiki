@@ -1,7 +1,21 @@
 ### **Eni Fejzo's Personal Log**
+# Week Three (10/04/2020 - 16/04/2020)
+***
+* The third meeting was held.
+* Like every week each one of us had to do a research on their given assignment.
+* I was assigned to do a research on External Requirements, with a major focus on Ethical and Regulatory Requirements. 
+  Regarding Regulatory Requirements, three main aspects were discussed: The Privacy Policy that every web based app is 
+  obliged to provide, e-commerce policies in case the customer decides to sell products online, and lastly the copyright. 
+  Ethical Requirements were discussed in two different perspectives, with respect to developers and the software itself. 
+  It is important for the software to deliver a quality solution that meets the specifications of the customer, providing 
+  them with clear information on how their data will be used. Developers on the other hand should not take any steps that 
+  might put the customer’s business interests at risk, and respect the rights and entitlements of other developers, 
+  avoiding plagiarism or the unethical or even illegal use of software components built by others.
+ * A more detailed research on the ethical and regulatory requirements can be found here:(https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-1.pdf)
+
 # Week Two (03/04/2020 - 08/04/2020
 ***
-* The second meeting was organized.
+* The second meeting was organised.
 * Each one of us had a topic assigned since last week's meeting to do a research on.
 * I was given the assignment to do a research on the platforms we could use to build our web app.
 * After a detailed research on advantages and disadvantages of different platforms, I suggested that the technologies we 
