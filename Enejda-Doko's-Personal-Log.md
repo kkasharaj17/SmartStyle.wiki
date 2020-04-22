@@ -3,6 +3,7 @@
 # Week 4
 * We had a meeting to discuss about our researches,evaluated each other's works and gave opinions.Based on group research and discussion I decided I needed to change some of the content and provide more laws and regulations regarding safety.
 * Furthermore, we covered the part of the designs and sketches to be included in the our project.
+* My finalized research is on Team Research File named enejda_doko_3_requirements.
 
 # Week 3
 
