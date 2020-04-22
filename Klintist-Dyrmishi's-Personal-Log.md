@@ -1,5 +1,8 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
+# Week Four (17/04/2020 - 23/04/2020)
+We had our weekly meeting and I presented my work to the other members of the group. It was well-liked and I explained how we can apply Dependability research points and Security research points. I picked the most important things that needed to be added to the system we will create and also explained what they are and what their purpose is. After I finished everything I sent it to the team leader for it to be included in the first draft of our project. Further information is on team research under the name Klintist-Dyrmishi-3 on documents.
+***
 # Week Three (10/04/2020 - 16/04/2020)
 We had another meeting where the team leader gave us different tasks and I picked Dependability and security requirements. I did some research on what they are and how we can adapt them to our site. There was a lot of information according to the requirements I picked so I narrowed it down. I focused mainly on the main points and came up with how we can use them and benefit from them. Further information is on team research under the name Klintist-Dyrmishi-2 on documents.
 ***
