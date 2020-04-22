@@ -1,5 +1,13 @@
 
 ***
+# Week Four (16/04/2020 - 22/04/2020)
+### Tasks Assigned 
+Tasked assigned were the same as in the previous meeting. The team leader, Keli, was to finish the functional requirements and do the sketches, which were discussed in this meeting. Fabjan and Klintisti had the product requirements specifications of the web application, while Sardi had the organizational ones. Eni had been assigned the external requirements; meanwhile Enejda had to work on the legislative ones.
+### Team Work
+Each member had written and showed their work regarding the functional and non-functional requirements to be reviewed and added into the first draft of requirement specifications due in Thursday. The sketches had already been drawn by the leader and were in length discussed by all of the team members if changes were required. Most of the work for the First Draft is finished. It only has to be collected and included into the one file in order to be uploaded on GitHub.
+### Next Meeting
+The meeting will once again be held online. The agenda will be to talk about the modeling of the system.
+***
 # Week Three (10/04/2020 - 16/04/2020)
 ### Tasks Assigned 
 As always tasks were assigned prior to the meeting for all the members to work on. It was assigned a group of the non functional requirements to each group member and the functional requirements and the project overview to the team captain to complete. 
