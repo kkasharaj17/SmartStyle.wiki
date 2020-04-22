@@ -1,5 +1,9 @@
 ### **Fabjan Kodra's Personal Log**
 ***
+## Week 4
+***
+we finish the fourth meeting.
+This meeting was all about the requirements process where every single member of the group presents his work to the others and after i upload my requirements on Github. 
 ## Week 3
 We had a third meeting and we discussed the specifications requirements process.
 As the one responsible for the admin user i chose to work on the usability requirements and efficiency requirements
