@@ -1,6 +1,9 @@
 ### **Sardi Shehu's Personal Log**
 
 ***
+## Week Four
+In the last group meeting, I was as always present and had to present how and what I had written in regard to those requirements I was assigned and researched on. Thanks also to the team leader, who asked the client about a few questions I had regarding the space and devices they have in the salon, I completed smoothly my job and handed it over to be added to the First Specifications Draft. My work, apart from the draft, can also be found in the Team Research folder under Documents with the name of Sardi-Shehu-3.
+***
 ## Week Three
 Previous to the group meeting, I took the job of researching the environmental, operational and development requirements under the organizational requirements group. In the meeting, unfortunately I had not done much research, but afterwards I looked up and found up quite a bit on the operational requirements. My research is on the Team Reach folder under the Documents with the name Sardi-Shehu-2.
 ***
