@@ -1,4 +1,13 @@
 ### **Eni Fejzo's Personal Log**
+# Week Four (10/04/2020 - 16/04/2020)
+***
+* The fourth meeting was held
+* Each one  of us had continued working on their assigned jobs.
+* I continued my research on regulatory and ethical requirements.
+* Further ideas were discussed with the group, and the research was finally complete and added to the requirements 
+  specifications first draft.
+* You can find the complete research in here: (https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-2.pdf)
+
 # Week Three (10/04/2020 - 16/04/2020)
 ***
 * The third meeting was held.
