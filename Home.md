@@ -1,5 +1,13 @@
 
 ***
+# Week Five (23/04/2020 - 30/04/2020)
+### Tasks Assigned 
+The tasked were divided based on the construction of User Scenarios for all the actors in the SmartStyle Salon Management System, which for reminder are Admin, Secretary, Accountant, Employee and Client. Each member had to construct and write down scenarios for their respective actor assigned.
+### Team Work
+The system functionality was once again discussed as new ways of operating came up as each member thought of their own work. Some issues arose which were dealt with in order to make a good system out of our project.
+### Next Meeting
+The meeting will once again be held online. The agenda will be to discuss and do the diagrams for the system.
+***
 # Week Four (16/04/2020 - 22/04/2020)
 ### Tasks Assigned 
 Tasked assigned were the same as in the previous meeting. The team leader, Keli, was to finish the functional requirements and do the sketches, which were discussed in this meeting. Fabjan and Klintisti had the product requirements specifications of the web application, while Sardi had the organizational ones. Eni had been assigned the external requirements; meanwhile Enejda had to work on the legislative ones.
