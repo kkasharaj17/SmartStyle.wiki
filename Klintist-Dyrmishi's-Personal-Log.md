@@ -1,5 +1,9 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
+# Week Five (24/04/2020 - 30/04/2020)
+We had our fifth meeting where our leader explained anything we were not clear about and gave us each a task. Everyone picked one of "user scenarios" and started working. I was given the accountant user scenario and I brought forward 11 points and how everything on the site of the accountant will work and the privileges s/he will have within their account.
+I sent the work to the group leader to check it and see if it was satisfying and she said it was okay. Further information is on team research under the name Klintist-Dyrmishi-4 on documents.
+***
 # Week Four (17/04/2020 - 23/04/2020)
 We had our weekly meeting and I presented my work to the other members of the group. It was well-liked and I explained how we can apply Dependability research points and Security research points. I picked the most important things that needed to be added to the system. We will create and also explained what they are and what their purpose is. After I finished everything I sent it to the team leader for it to be included in the first draft of our project. Further information is on team research under the name Klintist-Dyrmishi-3 on documents.
 ***
