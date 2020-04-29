@@ -1,5 +1,7 @@
 ### **Enejda Doko's Personal Log**
- 
+# Week Five
+An online meeting was held on Google Meet at 18:30 pm.We discussed on the section that is to be included in our project which is User scenarios and user cases.I selected to analyze the role of the secretary and all the activities she can make within the system.The day after the meeting I organized the information and created all the user stories, descriptions and consequences in a document which I later emailed to the group leader.
+
 # Week 4
 * We had a meeting to discuss about our researches,evaluated each other's works and gave opinions.Based on group research and discussion I decided I needed to change some of the content and provide more laws and regulations regarding safety.
 * Furthermore, we covered the part of the designs and sketches to be included in the our project.
