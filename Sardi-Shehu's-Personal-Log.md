@@ -1,6 +1,9 @@
 ### **Sardi Shehu's Personal Log**
 
 ***
+## Week Five
+This week I was assigned to compose the user scenarios regarding the Employee user of the system. I based my work on the sketches previously drawn and for further depth also consulted with the functional requirements in the first draft. Also, I was present in this week's meeting where we discussed on it. After finishing, I emailed my work to the leader to be included in the User Scenarios and Cases file in the Documents.
+***
 ## Week Four
 In the last group meeting, I was as always present and had to present how and what I had written in regard to those requirements I was assigned and researched on. Thanks also to the team leader, who asked the client about a few questions I had regarding the space and devices they have in the salon, I completed smoothly my job and handed it over to be added to the First Specifications Draft. My work, apart from the draft, can also be found in the Team Research folder under Documents with the name of Sardi-Shehu-3.
 ***
