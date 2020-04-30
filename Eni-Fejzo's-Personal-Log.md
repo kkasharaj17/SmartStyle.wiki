@@ -1,4 +1,12 @@
 ### **Eni Fejzo's Personal Log**
+# Week Five (23/04/2020 - 30/04/2020)
+***
+* The fifth meeting was held.
+* Like every other week each one of us had a job assigned to.
+* I was given the assignment to develop all the User Scenarios and Use Cases with respect to the Admin.
+* Several scenarios were analysed with respect to the functionality of the admin to create/modify/cancel appointments, 
+  add/delete employees, deactivate clients, download several PDF files etc.
+* A more detailed research can be found here:
 # Week Four (16/04/2020 - 22/04/2020)
 ***
 * The fourth meeting was held
