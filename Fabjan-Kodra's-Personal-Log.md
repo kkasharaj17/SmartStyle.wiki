@@ -1,6 +1,13 @@
 ### **Fabjan Kodra's Personal Log**
 ***
 ## Week 4
+we had a fifth meeting with the group members on google meet.
+in this meeting, we discussed user scenarios and user case.
+I chose to analyze and play the role of the client.
+while I was working I was in constant contact with my team leader.
+I finally sent my work by email to my team leader
+***
+## Week 4
 We finished the fourth meeting. This meeting was all about the requirements process where every single member of the group presents his work to the others and after i upload my requirements on Github. 
 
 ***
