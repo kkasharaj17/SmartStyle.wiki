@@ -1,7 +1,7 @@
 ### **Fabjan Kodra's Personal Log**
 ***
 ## Week 5
-we had a fifth meeting with the group members on google meet.
+We had a fifth meeting with the group members on google meet.
 in this meeting, we discussed user scenarios and user case.
 I chose to analyze and play the role of the client.
 while I was working I was in constant contact with my team leader.
