@@ -1,8 +1,8 @@
 ### **Enejda Doko's Personal Log**
-#Week Six
+# Week Six
 * meeting on google meet at 18:00 
 * we assigned tasks for each member
-*this week i needed to work on creating activity diagrams and use case diagram for the secretary user of the system
+* this week i needed to work on creating activity diagrams and use case diagram for the secretary user of the system
 * also I made some changes on my work of previous week and added some information
 
 # Week Five
