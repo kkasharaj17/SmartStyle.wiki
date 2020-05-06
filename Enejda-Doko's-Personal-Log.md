@@ -1,4 +1,10 @@
 ### **Enejda Doko's Personal Log**
+#Week Six
+* meeting on google meet at 18:00 
+* we assigned tasks for each member
+*this week i needed to work on creating activity diagrams and use case diagram for the secretary user of the system
+* also I made some changes on my work of previous week and added some information
+
 # Week Five
 An online meeting was held on Google Meet at 18:30 pm.We discussed on the section that is to be included in our project which is User scenarios and user cases.I selected to analyze the role of the secretary and all the activities she can make within the system.The day after the meeting I organized the information and created all the user stories, descriptions and consequences in a document which I later emailed to the group leader.
 
