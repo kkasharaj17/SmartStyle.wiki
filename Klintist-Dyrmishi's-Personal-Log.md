@@ -3,7 +3,7 @@
 # Week Six (01/05/2020 - 07/05/2020)
 We had our weekly meeting where we cleared our ideas on the diagrams and even asked questions on what wasn't clear to us.
 I did my task with the diagrams where I made diagrams for each of the user activity and the main diagram for user case.
-I consulted about my work with the team leader and showed her what I had done. Everything was positive and I uploaded my work on the diagrams folder under the name accountant.
+I consulted about my work with the team leader and showed her what I had done. Everything was positive and I uploaded my work on the diagrams folder under the name accountant. Further information is on team research under the name Klintist-Dyrmishi-5 on documents.
 ***
 # Week Five (24/04/2020 - 30/04/2020)
 We had our fifth meeting where our leader explained anything we were not clear about and gave us each a task. Everyone picked one of "user scenarios" and started working. I was given the accountant user scenario and I brought forward 11 points and how everything on the site of the accountant will work and the privileges s/he will have within their account.
