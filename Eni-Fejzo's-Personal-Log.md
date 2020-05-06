@@ -6,7 +6,7 @@
 * I was given the assignment to develop all the User Scenarios and Use Cases with respect to the Admin.
 * Several scenarios were analysed with respect to the functionality of the admin to create/modify/cancel appointments, 
   add/delete employees, deactivate clients, download several PDF files etc.
-* A more detailed research can be found here: https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-3.docx
+* A more detailed research can be found here: https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-3%20(1).pdf
 # Week Four (16/04/2020 - 22/04/2020)
 ***
 * The fourth meeting was held
