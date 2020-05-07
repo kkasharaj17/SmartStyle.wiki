@@ -1,7 +1,7 @@
 ### **Fabjan Kodra's Personal Log**
 
 ***
-## Week 5
+## Week 6
 We had a sixth meeting with the group on Google meet.
 In this meeting, we discuss especially for the diagrams where my duty is the diagram of the client.
 Until the end of my work, I have been in constant contact with my team leader.
