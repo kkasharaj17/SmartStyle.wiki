@@ -8,6 +8,7 @@
 * The diagrams can be found under the Diagrams folder of the SmartStyle repository.
 * Use Case Diagram (Admin): https://github.com/kkasharaj17/SmartStyle/blob/master/Diagrams/Use%20Cases%20Diagrams/Admin.png
 * Activity Diagrams (Admin):
+https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/Activity%20Diagrams/Admin
 # Week Five (23/04/2020 - 30/04/2020)
 ***
 * The fifth meeting was held.
