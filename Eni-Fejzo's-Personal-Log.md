@@ -1,4 +1,13 @@
 ### **Eni Fejzo's Personal Log**
+# Week Six (30/04/2020 - 07/05/2020)
+***
+* The sixth meeting was held
+* The jobs assigned for this week were building the use case diagrams for each user, and the activity diagrams for every 
+ scenario
+* I completed the use case diagram for my user (Admin), and also all the activity diagrams.
+* The diagrams can be found under the Diagrams folder of the SmartStyle repository.
+* Use Case Diagram (Admin):
+* Activity Diagrams (Admin):
 # Week Five (23/04/2020 - 30/04/2020)
 ***
 * The fifth meeting was held.
