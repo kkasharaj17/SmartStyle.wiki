@@ -1,5 +1,5 @@
 ### **Eni Fejzo's Personal Log**
-# Week Six (30/04/2020 - 07/05/2020)
+# Week Six (01/05/2020 - 07/05/2020)
 ***
 * The sixth meeting was held
 * The jobs assigned for this week were building the use case diagrams for each user, and the activity diagrams for every 
