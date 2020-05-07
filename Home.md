@@ -1,4 +1,11 @@
-
+***
+# Week Six (01/05/2020 - 07/05/2020)
+### Tasks Assigned 
+This week's assignments were the drawing and uploading of Activity and Use cases Diagrams on GitHub and finishing the second draft of the requirements documentation by the team. Each member had their user to work with in order to complete this tasks.
+### Team Work
+By the time the meeting was help, the member had finished and corrected the user scenarios and uses cases and were trying their hand on the website [draw.io](https://app.diagrams.net/), in which we were instructed to do the diagrams. There were some questions that were address in the meeting regarding a few processes of the users.
+### Next Meeting
+The meeting will once again be held online. The agenda will be to discuss and do the rest of the diagrams to be done for the project, such as ERD, Objects, Class Diagram, and so on.
 ***
 # Week Five (23/04/2020 - 30/04/2020)
 ### Tasks Assigned 
