@@ -1,3 +1,4 @@
+
 ***
 # Week Six (01/05/2020 - 07/05/2020)
 ### Tasks Assigned 
@@ -35,18 +36,18 @@ The meeting will once again be held online. By the next meeting, most of the res
 ### Tasks Assigned 
 Prior to this meeting, a few tasks were assigned to all of the team members in regards to the contact with the client and thought up of the overall functionality of the web application, as well as how it will be build. The Users of the system will be: Admin, Secretary, Accountant, Employee, and Client (in the first draft).
 ### Team Work
-Each member had done prior research on the assigned topic or user functionality and went in turns to elaborate on their thoughts and ideas. Since each had researched quite a lot, as a team we decided to open a folder in Github to include all of the individual research of each team member and then reference them shortly in the Personal Log; therefore, to better address each individual work at the end of the project. The research files of every member can be found in following the path SmartStyle/Documents/TeamResearch and there each file has the name of the team member who prepared it.
+Each member had done prior research on the assigned topic or user functionality and went in turns to elaborate on their thoughts and ideas. Since each had researched quite a lot, as a team we decided to open a folder in GitHub to include all of the individual research of each team member and then reference them shortly in the Personal Log; therefore, to better address each individual work at the end of the project. The research files of every member can be found in following the path SmartStyle/Documents/Team Research and there each file has the name of the team member who prepared it.
 ### Next Meeting
 Before the upcoming week, the requirements section will be explained by the professor and we will once again divide this work between ourselves. The meeting will be held online and at a time schedule agreed by everyone.
 ***
 # Week One++ (26/03/2020 - 02/04/2020)
 ### Team Contact
-We opened a common WhatsApp group of quick communication and due to COVID-19 this first week was held online on Google Meet where all were present. We elected team captain, Keli Kasharaj, and she directed the meeting. Everything sailed smoothly. ^-^
-### Github
-Each team member opened their own Github account and the captain added all of them to the project as contributors.
+We opened a common Whats App group of quick communication and due to COVID-19 this first week was held online on Google Meet where all were present. We elected team captain, Keli Kasharaj, and she directed the meeting. Everything sailed smoothly. ^-^
+### GitHub
+Each team member opened their own GitHub account and the captain added all of them to the project as contributors.
 ### Roles
 We decided on Team Captain, Researcher and Analyst, Designer, and Programmer and Tester as the rough chart for the role division in the project. These roles may be completed by one or more team members (perhaps even by all of the team).
 ### Meeting
 For all the next meetings, for now it was pushed due to the situation that they will be held online and a time scheduled agreed by everyone was set.
 ### Project
-Two ideas were proposed: a travel agency MIS and a spa and hairdresser salon MIS, from which the latter was agreed upon by the majority. The project will be one on the Management system of a real-life spa and hairdresser business in Tirana. Due to them wanting to not be publicized, it will be named by the group as SmartStyle Ltd.
+Two ideas were proposed: a travel agency management information system (MIS) and a spa and hairdresser salon MIS, from which the latter was agreed upon by the majority. The project will be one on the Management system of a real-life spa and hairdresser business in Tirane. Due to them wanting to not be publicized, it will be named by the group as SmartStyle Ltd.
