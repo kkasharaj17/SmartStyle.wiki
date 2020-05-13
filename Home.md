@@ -1,12 +1,25 @@
 
 ***
+# Week Six (08/05/2020 - 14/05/2020)
+### Tasks Assigned 
+The work was divided as follows: 
+
+* 	Activity/Swimlane Diagrams --- Eni & Fabjan
+* 	State Chart Diagrams --- Enejda 
+* 	Sequence Diagrams --- Keli & Sardi
+* 	Collaboration Diagrams --- Klintist
+### Team Work
+Seeing how we had focused mostly on making the Use Case boxes based on each individual user, we thought a common framework with adequate codification would be more beneficial and easier to construct the diagrams upon. Together we went through each one of the use cases, explaining in theory what each of them should do and how the steps would be in order to be clearer regarding the system idea as a whole and regarding the important details associated to it.
+### Next Meeting
+The meeting will once again be held online. The agenda will be to discuss and do the rest of the diagrams to be done for the project, such as ERD, DFD, Objects and Class Diagram, and so on.
+***
 # Week Six (01/05/2020 - 07/05/2020)
 ### Tasks Assigned 
 This week's assignments were the drawing and uploading of Activity and Use cases Diagrams on GitHub and finishing the second draft of the requirements documentation by the team. Each member had their user to work with in order to complete these tasks.
 ### Team Work
 By the time the meeting was help, the member had finished and corrected the user scenarios and uses cases and were trying their hand on the website [draw.io](https://app.diagrams.net/), in which we were instructed to do the diagrams. There were some questions that were address in the meeting regarding a few processes of the users.
 ### Next Meeting
-The meeting will once again be held online. The agenda will be to discuss and do the rest of the diagrams to be done for the project, such as ERD, Objects, Class Diagram, and so on.
+The meeting will once again be held online. The agenda will be to discuss and do the rest of the diagrams to be done for the project, such as Swimlane, State Chart, Sequence, and Collaboration Diagrams.
 ***
 # Week Five (23/04/2020 - 30/04/2020)
 ### Tasks Assigned 
