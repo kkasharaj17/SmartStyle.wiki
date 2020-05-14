@@ -1,6 +1,6 @@
 ### **Enejda Doko's Personal Log**
 
-#Week Seven (08/05/2020 - 14/05/2020)
+# Week Seven (08/05/2020 - 14/05/2020)
 * We held a meeting on google meet
 * This week we would construct other types of diagrams,each a specific group of diagrams
 * I was assigned StateChart Diagrams.
