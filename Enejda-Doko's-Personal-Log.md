@@ -1,4 +1,12 @@
 ### **Enejda Doko's Personal Log**
+
+#Week Seven (08/05/2020 - 14/05/2020)
+* We held a meeting on google meet
+* This week we would construct other types of diagrams,each a specific group of diagrams
+* I was assigned StateChart Diagrams.
+* Later on the week,I worked on building these diagrams based on Activity diagrams.
+* I also handed in to the group leader the final version of use cases and user scenarios.
+
 # Week Six
 * meeting on google meet at 18:00 
 * we assigned tasks for each member
