@@ -3,7 +3,8 @@
 # Week Seven (08/05/2020 - 14/05/2020)
 A seventh meeting was held where we picked upon which diagrams we would cover and each of us asked what was not clear and helped each other understand the diagrams better. I was given Collaboration diagrams for which I did research online to create a better idea and I explained how every object is connected with one another and how they work. 
 
-Collaboration diagrams can be found here (https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/Collaboration%20Diagrams)
+Collaboration diagrams can be found here: 
+ (https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/Collaboration%20Diagrams)
 ***
 # Week Six (01/05/2020 - 07/05/2020)
 We had our weekly meeting where we cleared our ideas on the diagrams and even asked questions on what wasn't clear to us.
