@@ -1,4 +1,13 @@
 ### **Eni Fejzo's Personal Log**
+# Week Seven (08/05/2020 - 14/05/2020)
+***
+* The seventh meeting was held
+* I was assigned to work on activity diagrams for every use case together with Fabjan.
+* I also prepared a couple of SwimLane Diagrams when necessary.
+* Diagrams can be found under the Diagrams folder of SmartStyle Project.
+* Here you can find the revised Activity Diagrams: 
+* Here you can find the SwimLane Diagrams:
+
 # Week Six (01/05/2020 - 07/05/2020)
 ***
 * The sixth meeting was held
