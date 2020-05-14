@@ -7,7 +7,7 @@
 * Later on the week,I worked on building these diagrams based on Activity diagrams.
 * I also handed in to the group leader the final version of use cases and user scenarios.
 
-# Week Six
+# Week Six(01/05/2020 - 07/05/2020)
 * meeting on google meet at 18:00 
 * we assigned tasks for each member
 * this week i needed to work on creating activity diagrams and use case diagram for the secretary user of the system
@@ -30,10 +30,10 @@ An online meeting was held on Google Meet at 18:30 pm.We discussed on the sectio
 * Also, important focus was given to laws regulating taxation system in Albania as they play an important role in the accounting and audit processes of the system.
 
 # Week 2
- 1. Decided on doing some research about the visual interface the users of software might have.
-2. Analyzed similar softwares and picked on best features in compliance with our business requirements as well.
-3. Discussed with the group the ideas I had about the client and employee side of software.
-4. Evaluated others' work and we all discussed in group about our progress.
+ * Decided on doing some research about the visual interface the users of software might have.
+* Analyzed similar softwares and picked on best features in compliance with our business requirements as well.
+* Discussed with the group the ideas I had about the client and employee side of software.
+* Evaluated others' work and we all discussed in group about our progress.
 * for more details regarding my work, a pdf material is attached on file Team Research 
 
 # Week 1
