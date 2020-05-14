@@ -5,7 +5,7 @@
 * I was assigned to work on activity diagrams for every use case together with Fabjan.
 * I also prepared a couple of SwimLane Diagrams when necessary.
 * Diagrams can be found under the Diagrams folder of SmartStyle Project.
-* Here you can find the revised Activity Diagrams: 
+* Here you can find the revised Activity Diagrams: https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/Activity%20Diagrams%20FINAL
 * Here you can find the SwimLane Diagrams:
 
 # Week Six (01/05/2020 - 07/05/2020)
