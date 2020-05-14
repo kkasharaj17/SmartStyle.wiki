@@ -1,5 +1,8 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
+# Week Seven (08/05/2020 - 14/05/2020)
+A seventh meeting was held where we picked upon which diagrams we would cover and each of us asked what was not clear and helped each other understand the diagrams better. I was given Collaboration diagrams for which I did research online to create a better idea and I explained how every object is connected with one another and how they work.
+***
 # Week Six (01/05/2020 - 07/05/2020)
 We had our weekly meeting where we cleared our ideas on the diagrams and even asked questions on what wasn't clear to us.
 I did my task with the diagrams where I made diagrams for each of the user activity and the main diagram for user case.
