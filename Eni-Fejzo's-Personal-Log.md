@@ -7,7 +7,7 @@
 * Diagrams can be found under the Diagrams folder of SmartStyle Project.
 * Here you can find the revised Activity Diagrams: https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/Activity%20Diagrams%20FINAL
 * Here you can find the SwimLane Diagrams: https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/AC%20Swimlane%20Diagrams
-* Here you can find Revised Use Cases for Admin: https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/eni-fejzo-4.pdf
+
 
 # Week Six (01/05/2020 - 07/05/2020)
 ***
