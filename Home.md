@@ -1,6 +1,6 @@
 
 ***
-# Week Six (08/05/2020 - 14/05/2020)
+# Week Seven (08/05/2020 - 14/05/2020)
 ### Team Work
 Seeing how we had focused mostly on making the Use Case boxes based on each individual user, we thought a common framework with adequate codification would be more beneficial and easier to construct the diagrams upon. Together we went through each one of the use cases, explaining in theory what each of them should do and how the steps would be in order to be clearer regarding the system idea as a whole and regarding the important details associated to it.
 ### Tasks Assigned 
