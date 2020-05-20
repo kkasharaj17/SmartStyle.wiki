@@ -1,5 +1,11 @@
 
 ***
+# Week Eight (15/05/2020 - 21/05/2020)
+### Team Work and Task Assigned
+This week was a regroup and review of all the work done so far regarding the project. We decided it would be best to stop the leaking of the current diagrams before deciding to go on and finishing the last four of them. This was a group decision seeing how time also runs short for graduate students.
+### Next Meeting
+The meeting will once again be held online. The agenda will be to discuss and do the rest of the diagrams to be done and to conclude the design schema elements of the project.
+***
 # Week Seven (08/05/2020 - 14/05/2020)
 ### Team Work
 Seeing how we had focused mostly on making the Use Case boxes based on each individual user, we thought a common framework with adequate codification would be more beneficial and easier to construct the diagrams upon. Together we went through each one of the use cases, explaining in theory what each of them should do and how the steps would be in order to be clearer regarding the system idea as a whole and regarding the important details associated to it.
