@@ -1,6 +1,15 @@
 ### **Fabjan Kodra's Personal Log**
 
 ***
+## Week 8
+we had an eight meeting and in this meeting, we discussed again the diagrams.
+we checked our diagram with Eni once again due to the feedback of the professor. 
+***
+## Week 7
+we had a seven meeting and we discussed diagrams.
+I was assigned to work with Eni on activity diagrams.
+we also prepared a SwimLine diagram.
+***
 ## Week 6
 We had a sixth meeting with the group on Google meet.
 In this meeting, we discuss especially for the diagrams where my duty is the diagram of the client.
