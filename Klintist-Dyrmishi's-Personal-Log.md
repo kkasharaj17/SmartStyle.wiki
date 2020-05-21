@@ -1,5 +1,8 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
+# Week Eight (15/05/2020 - 21/05/2020)
+The eighth meeting was held once again online with the group and we all decided to review our work so far and make the changes that needed to be done. After the advice, the professor gave us last week I started rearranging my diagrams again. Due to the high volume of homework and projects, we decided altogether that it would be better if we started the last group of diagrams this upcoming week.
+***
 # Week Seven (08/05/2020 - 14/05/2020)
 A seventh meeting was held where we picked upon which diagrams we would cover and each of us asked what was not clear and helped each other understand the diagrams better. I was given Collaboration diagrams for which I did research online to create a better idea and I explained how every object is connected with one another and how they work. 
 
