@@ -1,5 +1,13 @@
 ### **Enejda Doko's Personal Log**
 
+# Week Eight(14/05/2020-21/05/2020)
+
+* We held a meeting and made an unanimous decision to not continue with building other groups of diagrams
+ but revise the ones we had built last week and correct their faults to produce a final version of them.
+* Due to a limitation in time I watched some YouTube material on variables in stateChart do have a clearer view.
+* I performed changes to one of the diagrams to illustrate what I had understood and show to the professor so he can make further critics and corrections.
+*During the other week I will be working on all StateCharts all over and possibly another group of diagram.
+
 # Week Seven (08/05/2020 - 14/05/2020)
 * We held a meeting on google meet
 * This week we would construct other types of diagrams,each a specific group of diagrams
