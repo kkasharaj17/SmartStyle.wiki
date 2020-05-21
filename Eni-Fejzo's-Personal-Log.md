@@ -1,4 +1,13 @@
 ### **Eni Fejzo's Personal Log**
+# Week Eight (15/05/2020 - 21/05/2020)
+***
+* The eighth meeting was held
+* Due to the feedback received last week from the professor, we decided to take another look to the diagrams of last week, 
+ and not to build the other diagrams left.
+* I revised the Activity Diagrams & SwimLane Diagrams. 
+* Here you can find the revised Activity Diagrams: https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/Activity%20Diagrams%20FINAL
+* Here you can find the revised SwimLane Diagrams: https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/AC%20Swimlane%20Diagrams
+
 # Week Seven (08/05/2020 - 14/05/2020)
 ***
 * The seventh meeting was held
