@@ -1,5 +1,8 @@
 ### **Sardi Shehu's Personal Log**
 ***
+## Week Eight
+This week I worked with the team leader, Keli to finish and review the sequence diagrams. The diagrams are uploaded on GitHub  from the diagram web application to GitHub in the Diagrams/Sequence Diagrams folder.
+***
 ## Week Seven
 We held a meeting in which I was present this time to discuss all the diagrams we need to create. 
 I was teamed up with Keli in order to do the sequence diagrams for the system and fix the use cases boxes for the draft in order for each diagram to correspond to them. The diagrams are uploaded from the diagram web application to GitHub in the Diagrams/Sequence folder.
