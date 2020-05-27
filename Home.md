@@ -1,4 +1,9 @@
-
+***
+# Week Nine (22/05/2020 - 28/05/2020)
+### Team Work and Task Assigned
+Due to COVID-19 pandemic, this project has been part of the midterm grading and this is the last week of team reporting before the hand-in of the work done so far. Therefore, it was seen adequate, after finishing everything, except for the DFD diagrams which were assigned to Eni Fejzo to compose, that all the team members work on a final composite review of the project, with the "fresh eyes" of our fellow members to read and comment on the others work, to then also fairly judge the importance of the excellent team work so far and the individual hard work of each one. Therefore, this week we were engaged on reviewing and correct all the inclusive work in regards to our SmartStyle project.
+### Next Meeting
+Next meeting plans are still open as we need to consult with the professor as to how exactly we need to progress further on.
 ***
 # Week Eight (15/05/2020 - 21/05/2020)
 ### Team Work and Task Assigned
