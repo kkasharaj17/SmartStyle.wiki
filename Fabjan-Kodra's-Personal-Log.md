@@ -1,4 +1,8 @@
-### **Fabjan Kodra's Personal Log**
+### **Fabjan Kodra's Personal Log*****
+## Week 9
+meeting nr 9 we discuss the personal template for every member of the group.
+after finishing my personal template i start working on activity diagrams and SwimLine diagram.
+I download all the diagrams from GitHub and i upload on Word and after i send it to my team leader per email. 
 
 ***
 ## Week 8
