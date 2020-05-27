@@ -1,5 +1,8 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
+# Week Nine (22/05/2020 - 28//05/2020)
+The Ninth week we held our usual meeting online with the group and we made a review of all the work we have done so far to make it ready and submit it as part of our midterm exam. I finished all of my collaboration diagrams as well as downloaded them and inserted them on a word folder and sent it to our team leader to combine it with all the other diagrams. I think right now every member of our group is clear on what we have done and every question we had till now with the great spirit of teamwork has been solved.
+***
 # Week Eight (15/05/2020 - 21/05/2020)
 The eighth meeting was held once again online with the group and we all decided to review our work so far and make the changes that needed to be done. After the advice, the professor gave us last week I started rearranging my diagrams again. Due to the high volume of homework and projects, we decided altogether that it would be better if we started the last group of diagrams this upcoming week.
 ***
@@ -25,7 +28,7 @@ We had our weekly meeting and I presented my work to the other members of the gr
 We had another meeting where the team leader gave us different tasks and I picked Dependability and security requirements. I did some research on what they are and how we can adapt them to our site. There was a lot of information according to the requirements I picked so I narrowed it down. I focused mainly on the main points and came up with how we can use them and benefit from them. Further information is on team research under the name Klintist-Dyrmishi-2 on documents.
 ***
 # Week Two (03/04/2020 - 09/04/2020)
-The team leader gave us several tasks where each member had to pick 2 topics and research about them. Personally I picked
+The team leader gave us several tasks where each member had to pick 2 topics and research about them. Personally, I picked
 Client reservations and privileges and Contact with suppliers. I did some research on hairstyling salons and found some interesting stuff that we can use on our program starting from client accounts, to competitions and membership titles. Regarding "Contact with suppliers" I had several ideas that we can use on our program to make everything easier for us and even opportunities to get contacted by different suppliers in the market. My ideas were liked in general and we will pick some of them to apply to our website. For further information, I uploaded my work on team research under the name Klintist-Dyrmishi-1 on documents. 
 *** 
 # Week One (26/03/2020 - 02/04/2020)
