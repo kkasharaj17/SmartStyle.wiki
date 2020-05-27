@@ -1,5 +1,12 @@
 ### **Enejda Doko's Personal Log**
 
+# Week Nine (22/05/2020 - 28/05/2020)
+
+* This meeting was held to give a final hand to all the work we have done so far.
+We were assigned to deliver our completed diagrams in a word document so the team leader can assemble them together and complete the full document of the project.
+* Before handing in the word document I also made some little changes in few diagrams.
+* Also,I started completing the reports to be delivered to the assistant.
+
 # Week Eight(14/05/2020-21/05/2020)
 
 * We held a meeting and made an unanimous decision to not continue with building other groups of diagrams
