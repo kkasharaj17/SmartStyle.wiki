@@ -1,5 +1,12 @@
 ### **Eni Fejzo's Personal Log**
-# Week Eight (15/05/2020 - 21/05/2020)
+# Week Nine (22/05/2020 - 28/05/2020)
+***
+* The Ninth meeting was held
+* This was the final for the month and before the midterm project submission.
+* While the rest of the group was working on reviewing the work done so far by the group, I was assigned to work on the 
+  Data Flow Diagrams.
+* DFDs can be found here:
+# Week Eight (15/05/2020 - 21/05/2020).
 ***
 * The eighth meeting was held
 * Due to the feedback received last week from the professor, we decided to take another look to the diagrams of last week, 
