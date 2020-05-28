@@ -5,7 +5,7 @@
 * This was the final for the month and before the midterm project submission.
 * While the rest of the group was working on reviewing the work done so far by the group, I was assigned to work on the 
   Data Flow Diagrams.
-* DFDs can be found here:
+* DFDs can be found here: https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/DFD
 # Week Eight (15/05/2020 - 21/05/2020).
 ***
 * The eighth meeting was held
