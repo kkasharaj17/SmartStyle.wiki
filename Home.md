@@ -1,4 +1,16 @@
 ***
+# Week Ten (29/05/2020 - 03/06/2020)
+### Team Work and Task Assigned
+* Reviewed all the Behavioral Diagrams for each user and as a group
+* Reviewed all the DF and ER Diagrams for each user and as a group
+* Reviewed and made changes to the Functional Requirements
+* Reviewed and made changes to the Requirement Specifications
+* Added all the Diagrams to the Requirement Specifications
+* Each member completed and handed in the Personal Submission
+* Team leader handed in GitHub and by email the full Requirement Specifications
+### Next Meeting
+Since the only Diagrams remaining to construct are the Structural Diagrams, we decided that in the next meeting we would decide who would do which of the previously mentioned diagrams to have a template ready for review. Most probably the time and place will be the same as always, meaning online with camera and speaker on the Google meet platform starting around 5:00 or 6:00 p.m. on the upcoming Monday. 
+***
 # Week Nine (22/05/2020 - 28/05/2020)
 ### Team Work and Task Assigned
 Due to COVID-19 pandemic, this project has been part of the midterm grading and this is the last week of team reporting before the hand-in of the work done so far. Therefore, it was seen adequate, after finishing everything, except for the DFD diagrams which were assigned to Eni Fejzo to compose, that all the team members work on a final composite review of the project, with the "fresh eyes" of our fellow members to read and comment on the others work, to then also fairly judge the importance of the excellent team work so far and the individual hard work of each one. Therefore, this week we were engaged on reviewing and correct all the inclusive work in regards to our SmartStyle project.
