@@ -1,5 +1,11 @@
 ### **Sardi Shehu's Personal Log**
 ***
+## Week Ten
+I downloaded and prepared the diagrams in a word file for the team leader to easily insert them in the Specification Requirements file for the Midterm submission. I also completed and sent by email my Personal Submission document.
+***
+## Week Nine
+I helped to review the UML Diagrams.
+***
 ## Week Eight
 This week I worked with the team leader, Keli to finish and review the sequence diagrams. The diagrams are uploaded on GitHub  from the diagram web application to GitHub in the Diagrams/Sequence Diagrams folder.
 ***
