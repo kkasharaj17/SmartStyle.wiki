@@ -1,4 +1,10 @@
 ### **Eni Fejzo's Personal Log**
+# Week Ten (29/05/2020 - 03/06/2020)
+***
+* Tenth meeting was held.
+* A revision of all diagrams was conducted.
+* I revised the Activity, SwimLane and Data Flow Diagrams.
+* The next meeting was scheduled
 # Week Nine (22/05/2020 - 28/05/2020)
 ***
 * The Ninth meeting was held
