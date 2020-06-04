@@ -1,4 +1,8 @@
 ### **Enejda Doko's Personal Log**
+# Week Ten (29/05/2020 - 03/06/2020)
+
+* In this meeting we reviewed all diagrams, requirements specifications and user scenarios and use cases.
+* I completed the personal submission to be delivered to the teacher's assistant within 31st of May.
 
 # Week Nine (22/05/2020 - 28/05/2020)
 
