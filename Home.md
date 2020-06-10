@@ -1,4 +1,14 @@
 ***
+# Week Eleven (04/06/2020 - 10/06/2020)
+### Team Work and Task Assigned
+* Component Diagram - Eni
+* Deployment Diagram - Enedja
+* Gantt chart - Klintist
+* Network Diagram - Sardi 
+* Class and object diagrams - Keli & Fabjani
+### Next Meeting
+After all this last things design wise are finished, the software prototype building will begin by the group which will last until 24 or 25 of June, one day before project presentation.
+***
 # Week Ten (29/05/2020 - 03/06/2020)
 ### Team Work and Task Assigned
 * Reviewed all the Behavioral Diagrams for each user and as a group
