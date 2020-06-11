@@ -3,10 +3,10 @@
 ***
 * The eleventh meeting was held
 * I was assigned to work on the Component Diagram.
-* You can find the constructed component diagram here:
+* You can find the constructed component diagram here: https://github.com/kkasharaj17/SmartStyle/tree/master/Diagrams/Component%20Diagram
 # Week Eleven (04/06/2020 - 10/06/2020)
-* Tenth meeting was held.
 ***
+* Tenth meeting was held.
 * A revision of all diagrams was conducted.
 * I revised the Activity, SwimLane and Data Flow Diagrams.
 * The next meeting was scheduled
