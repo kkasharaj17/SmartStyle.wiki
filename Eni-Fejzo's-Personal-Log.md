@@ -1,7 +1,12 @@
 ### **Eni Fejzo's Personal Log**
 # Week Ten (29/05/2020 - 03/06/2020)
 ***
+* The eleventh meeting was held
+* I was assigned to work on the Component Diagram.
+* You can find the constructed component diagram here:
+# Week Eleven (04/06/2020 - 10/06/2020)
 * Tenth meeting was held.
+***
 * A revision of all diagrams was conducted.
 * I revised the Activity, SwimLane and Data Flow Diagrams.
 * The next meeting was scheduled
