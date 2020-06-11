@@ -1,4 +1,8 @@
 ### **Enejda Doko's Personal Log**
+#Week Eleven (04/06/2020 - 10/06/2020)
+* we discussed on new diagrams we had to construct
+* I was assigned to take care of deployment diagrams.
+* I gathered information about this diagram online and constructed one.
 # Week Ten (29/05/2020 - 03/06/2020)
 
 * In this meeting we reviewed all diagrams, requirements specifications and user scenarios and use cases.
