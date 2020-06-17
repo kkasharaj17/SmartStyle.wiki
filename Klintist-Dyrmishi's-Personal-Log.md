@@ -1,7 +1,7 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
 # Week Eleven
-
+We discussed on the new diagrams and charts and I was assigned the Gantt chart. I started gathering information and researching on what platform I should use to do them given that many of them are offered with payments.
 ***
 # Week Ten (29/05/2020 - 04/05/2020)
 We had our weekly meeting and we reviewed every diagram we had done if anything needed to be changed.
