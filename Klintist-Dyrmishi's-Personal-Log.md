@@ -1,6 +1,13 @@
 ***
 ### **Klintist Dyrmishi's Personal Log**
-# Week Nine (22/05/2020 - 28//05/2020)
+# Week Eleven
+
+***
+# Week Ten (29/05/2020 - 04/05/2020)
+We had our weekly meeting and we reviewed every diagram we had done if anything needed to be changed.
+I finished my final little things that needed to be done and everything was okay and sent to the professor before 31 May.
+***
+# Week Nine (22/05/2020 - 28/05/2020)
 The Ninth week we held our usual meeting online with the group and we made a review of all the work we have done so far to make it ready and submit it as part of our midterm exam. I finished all of my collaboration diagrams as well as downloaded them and inserted them on a word folder and sent it to our team leader to combine it with all the other diagrams. I think right now every member of our group is clear on what we have done and every question we had till now with the great spirit of teamwork has been solved. Further information is on team research: https://github.com/kkasharaj17/SmartStyle/blob/master/Documents/Team%20Research/Klintist-Dyrmishi-6.pdf
 ***
 # Week Eight (15/05/2020 - 21/05/2020)
