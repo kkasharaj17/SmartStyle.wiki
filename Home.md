@@ -3,9 +3,8 @@
 ### Team Work and Task Assigned
 * Component Diagram - Eni
 * Deployment Diagram - Enedja
-* Gantt chart - Klintist
-* Network Diagram - Sardi 
-* Class and object diagrams - Keli & Fabjani
+* Gantt chart and Network Diagram - Klintist 
+* Class and object diagrams - Sardi & Fabjani
 ### Next Meeting
 After all this last things design wise are finished, the software prototype building will begin by the group which will last until 24 or 25 of June, one day before project presentation.
 ***
